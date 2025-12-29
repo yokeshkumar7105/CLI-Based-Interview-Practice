@@ -1,0 +1,5 @@
+pandas
+pyfiglet
+tabulate
+reportlab
+PyPDF2
